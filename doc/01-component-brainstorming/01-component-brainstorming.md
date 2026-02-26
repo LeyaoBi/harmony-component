@@ -1,12 +1,12 @@
 # Portfolio Part 1: Component Brainstorming
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) then delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) then delete this comment -->
-- **Due Date**: <!-- TODO: fill with due date and time (e.g., 10/17 @ 3:10 PM EST) then delete this comment -->
+- **Name**: Leyao Bi<!-- TODO: fill with first and last name (e.g., Brutus Buckeye) then delete this comment -->
+- **Dot Number**: bi.211<!-- TODO: fill with OSU dot number (e.g., buckeye.17) then delete this comment -->
+- **Due Date**: 2/6 @ 12:40 PM EST<!-- TODO: fill with due date and time (e.g., 10/17 @ 3:10 PM EST) then delete this comment -->
 
 ## Assignment Overview
 
-<!-- TODO: read the assignment overview then delete this comment -->
+
 
 The overall goal of the portfolio project is to have you design and implement
 your own OSU component. There are no limits to what you choose to design and
@@ -29,7 +29,7 @@ implement.
 
 ## Assignment Checklist
 
-<!-- TODO: browse the checklist then delete this comment -->
+
 
 To be sure you have completed everything on this assignment, we have littered
 this document with TODO comments. You can browse all of them in VSCode by
@@ -52,7 +52,7 @@ to the tree diagram (you may remove this one as well):
 
 ## Assignment Learning Objectives
 
-<!-- TODO: read the assignment learning objectives then delete this comment -->
+
 
 Without learning objectives, there really is no clear reason why a particular
 assessment or activity exists. Therefore, to be completely transparent, here is
@@ -67,7 +67,7 @@ project. Specifically, students should be able to:
 
 ## Assignment Rubric: 10 Points
 
-<!-- TODO: read the assignment rubric then delete this comment -->
+
 
 Again, to be completely transparent, most of the portfolio project, except the
 final submission, is designed as a formative assessment. Formative assessments
@@ -106,7 +106,8 @@ Below is further rationale/explanation for the rubric items above:
 > brainstorming. Plus it helps us get to know you better! Feel free to share
 > images in this section.
 
-<!-- TODO: briefly talk about your interests then delete this comment.
+I am interested in the intersection of computer science, data analysis, and music. I have a long background in piano performance, which has shaped how I think about structure, patterns, and abstraction. Academically, I am interested in software design and data-driven modeling, especially how well-designed components can represent real-world systems. These interests motivated me to brainstorm components related to musical structure and analysis.
+
 Also, protip: you can preview what your response looks like by hitting
 the magnifying glass icon in the upper-right corner or pressing CTRL+K and
 then V. This kind of button combination is called a chord, for whatever
@@ -114,7 +115,7 @@ reason -->
 
 ## Assignment
 
-<!-- TODO: read the assignment section then delete this comment -->
+
 
 As previously stated, you are tasked with brainstorming 3 possible components.
 To aid you in this process, we have provided [some example components][example-components]
@@ -122,7 +123,7 @@ that may help you in your brainstorming. All of these components were made at
 some point by one of your peers, so you should feel confident that you can
 accomplish any of them.
 
-<!-- TODO: browse the list of possible projects then delete this comment -->
+
 
 There is no requirement that you use any of the components listed above.
 If you want to model something else, go for it! Very common early object
@@ -143,7 +144,7 @@ about different ways you might allow a client to manipulate your component.
 
 ### Example Component
 
-<!-- TODO: review this example component then delete this comment -->
+
 
 To help you brainstorm a few components, we've provided an example below of a
 component you already know well: NaturalNumber. We highly recommend that you
@@ -211,68 +212,68 @@ will likely refine your design to make your implementation easier to use.
 
 > Please use this section to share your designs.
 
-- Component Design #1: <!-- TODO: give component a name then delete this comment -->
+- Component Design #1: HarmonyProgression
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - This component models a musical harmony progression as an ordered sequence of chords. The goal is to provide a minimal kernel that supports manipulating the progression at a structural level, while allowing secondary methods to reason about musical properties such as tension, resolution, and functional harmony.
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - void addChordToEnd(Chord c): Adds a chord to the end of the progression. Chord removeChordFromEnd(): Removes and returns the last chord in the progression. int length(): Returns the number of chords in the progression.
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - boolean isResolved(): Reports whether the progression ends in a tonic-resolving chord. Chord getChordAt(int index): Returns the chord at a given position without modifying the progression. void transpose(int interval): Transposes every chord in the progression by a given interval.
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. OSU components are typically mutable, and musical progressions are naturally built and modified over time.
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. This component would likely rely on an internal Chord class to represent harmonic units.
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. Constants such as TONIC, DOMINANT, or scale degrees could be represented using enums.
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. For example, transpose can be implemented by repeatedly removing chords using removeChordFromEnd, transposing them, and re-adding them using addChordToEnd.
 
-- Component Design #2: <!-- TODO: give component a name then delete this comment -->
+- Component Design #2: Chord
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - This component models a musical chord as a collection of pitch classes and a harmonic quality. The kernel focuses on representing and modifying the chord structure, while secondary methods interpret musical meaning.
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - void addPitch(int pitchClass): Adds a pitch class to the chord. void removePitch(int pitchClass): Removes a pitch class from the chord. int size(): Returns the number of pitch classes in the chord.
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - boolean isMajor(): Reports whether the chord is major. boolean isMinor(): Reports whether the chord is minor. void invert(): Inverts the chord by rotating its pitch structure.
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. Chords may change structure during analysis or transformation.
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Possibly a Set<Integer> to represent pitch classes.
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. Enums for chord quality (MAJOR, MINOR, DIMINISHED).
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. For example, invert can be implemented by removing the lowest pitch and re-adding it at the top using kernel methods.
 
-- Component Design #3: <!-- TODO: give component a name then delete this comment -->
+- Component Design #3: RhythmPattern
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - This component models a rhythmic pattern as a sequence of durations. The kernel provides basic sequence manipulation, while secondary methods interpret rhythmic structure.
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - void addDuration(int beats): Adds a rhythmic duration to the pattern. int removeLastDuration(): Removes and returns the last duration. int length(): Returns the number of durations in the pattern.
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - int totalBeats(): Returns the total number of beats in the pattern. boolean isBalanced(): Reports whether the pattern evenly fills a measure. void normalize(): Adjusts durations so the pattern fits a fixed time signature.
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. Rhythm patterns are often constructed iteratively.
     - Would this component rely on any internal classes (e.g., `Map.Pair`)?
       Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - No. Primitive integers are sufficient.
     - Would this component need any enums or constants (e.g.,
       `Program.Instruction`)? Answer and explain:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. Constants for common time signatures (e.g., 4/4).
     - Can you implement your secondary methods using your kernel methods?
       Answer, explain, and give at least one example:
-      - <!-- TODO: provide an argument then delete this comment -->
+      - Yes. totalBeats can be implemented by repeatedly removing durations, summing them, and restoring the pattern.
 
 ## Post-Assignment
 
@@ -280,8 +281,6 @@ The following sections detail everything that you should do once you've
 completed the assignment.
 
 ### Changelog
-
-<!-- TODO: create CHANGELOG then delete this comment -->
 
 At the end of every assignment, you should update the
 [CHANGELOG.md](../../CHANGELOG.md) file found in the root of the project folder.
@@ -320,7 +319,7 @@ of development.
 
 ### Submission
 
-<!-- TODO: read the submission instructions then delete this comment -->
+
 
 If you have completed the assignment using this template, we recommend that
 you convert it to a PDF before submission. If you're not sure how, check out
@@ -330,11 +329,10 @@ all your work is there before submitting. For future assignments, you will
 just be submitting a link to a pull request. This will be the only time
 you have to submit any PDFs.
 
-<!-- TODO: upload a PDF of this document and the CHANGELOG to Carmen then delete this comment -->
 
 ### Peer Review
 
-<!-- TODO: review the peer review guidelines then delete this comment -->
+
 
 Following the completion of this assignment, you will be assigned three
 students' component brainstorming assignments for review. Your job during the

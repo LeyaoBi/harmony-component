@@ -6,6 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Calendar Versioning](https://calver.org/) of
 the following form: YYYY.0M.0D.
 
+## 2026.03.09
+
+### Added
+- Designed kernel and enhanced interfaces for the HarmonyProgression component.
+- Added a hierarchy diagram for the HarmonyProgression component.
+
+### Updated
+- Refined the HarmonyProgression proof-of-concept into separate interface definitions.
+- Renamed the proof-of-concept class to HarmonyProgression1 to avoid a naming conflict with the enhanced interface.
+
+## 2026.02.25
+
+### Added
+- Implemented HarmonyProgression proof-of-concept
+- Added main method demonstrating component behavior
+
 ## [Unreleased]
 
 - Disabled an aspect of the coderunner extension

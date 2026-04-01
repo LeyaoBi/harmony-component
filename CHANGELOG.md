@@ -12,6 +12,34 @@ the following form: YYYY.0M.0D.
 - Fixed broken links
 - Disabled AI features globally
 
+
+## 2026.03.31
+
+### Added
+- Implemented HarmonyProgressionSecondary abstract class
+- Added supporting types Pitch, Quality, and Chord for the harmony component
+
+### Updated
+- Implemented secondary methods isEmpty, clear, containsChord, and toDisplayString using kernel methods
+- Implemented common object methods such as toString, equals, and hashCode
+- Refined HarmonyProgression-related design so the abstract class can operate over chords
+
+## 2026.03.09
+
+### Added
+- Designed kernel and enhanced interfaces for the HarmonyProgression component
+- Added a hierarchy diagram for the HarmonyProgression component
+
+### Updated
+- Refined the HarmonyProgression proof-of-concept into separate interface definitions
+- Renamed the proof-of-concept class to HarmonyProgression1 to avoid a naming conflict with the enhanced interface
+
+## 2026.02.25
+
+### Added
+- Implemented HarmonyProgression proof-of-concept
+- Added main method demonstrating component behavior
+
 ## [2024.12.30]
 
 - Added table-based rubrics to all 6 parts of the project

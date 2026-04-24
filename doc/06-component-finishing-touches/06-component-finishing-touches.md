@@ -1,8 +1,8 @@
 # Portfolio Part 6: Finishing Touches
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) and delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) and delete this comment -->
-- **Due Date**: <!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) and delete this comment -->
+- **Name**: Leyao Bi<!-- TODO: fill with first and last name (e.g., Brutus Buckeye) and delete this comment -->
+- **Dot Number**: bi.211<!-- TODO: fill with OSU dot number (e.g., buckeye.17) and delete this comment -->
+- **Due Date**: 4/24 @ 12:40 PM EST<!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) and delete this comment -->
 
 ## Assignment Overview
 
@@ -50,7 +50,7 @@ course, but just knowing about them could set you up for long term success.
 
 ## Assignment Checklist
 
-<!-- TODO: browse the checklist then delete this comment -->
+
 
 To be sure you have completed everything on this assignment, we have littered
 this document with TODO comments. You can browse all of them in VSCode by
@@ -141,7 +141,7 @@ to see them. If you don't like this workflow, you may try following the
 rebase strategies described [here](https://stackoverflow.com/questions/35790561/working-while-waiting-for-pending-pr)
 and [here](https://stackoverflow.com/questions/18021888/continue-working-on-a-git-branch-after-making-a-pull-request).
 
-<!-- TODO: make a new branch from main then delete this comment -->
+
 
 ## Assignment Tasks
 
@@ -307,18 +307,42 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I think I understand software development much better after completing this
+portfolio project. Before this project, I mostly thought software development
+was just about writing code that worked and fixing errors until the program
+ran correctly. After building my own component, I understand that software
+development also involves planning abstractions, organizing code across
+interfaces, abstract classes, and implementations, writing tests, documenting
+design decisions, and polishing the final product so that other people can
+understand and use it. This project felt more realistic than many smaller
+assignments because I had to manage the structure of the whole project over
+time instead of only completing one isolated task.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+Yes, this project exposed some gaps in my understanding. One gap was applying
+the OSU software discipline in my own original design instead of only reading
+or using existing components. In particular, I had to think more carefully
+about the difference between kernel methods and secondary methods, and which
+responsibilities belonged at each layer. Another gap was testing. Writing
+JUnit tests for my own component was harder than testing against a reference
+implementation, because I had to think more carefully about what behavior and
+state should be checked. I addressed these gaps by reviewing course ideas,
+checking my design step by step, running tests often, and revising my code as
+my understanding improved.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+My perspective on software development has become more positive through this
+project. I still enjoy it, but now I see it as a much broader process than I
+did before. Good software is not just code that produces the right output. It
+also needs structure, readability, maintainability, testing, and clear
+documentation. I think I enjoyed this project more because I was able to work
+on an idea connected to one of my personal interests. That made the work feel
+more meaningful than simply completing an exercise with a fixed answer.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -326,29 +350,60 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+Through this process, I picked up both technical and non-technical skills.
+Technically, I learned more about designing Java components with interfaces and
+abstract classes, implementing layered methods, applying design-by-contract,
+and writing JUnit tests for my own code. I also improved at organizing a
+project with GitHub, maintaining documentation, and building example use
+cases. Beyond software skills, I improved my ability to connect technical work
+with a personal interest area, since this project combined computer science
+with music theory. I also became more patient with revision, debugging, and
+incremental improvement.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Designed and implemented a custom Java software component using interface-
+  based and layered architecture
+- Applied design-by-contract principles to component development
+- Developed JUnit test suites for kernel and secondary methods
+- Created technical documentation and example use cases for a reusable
+  software component
+- Used Git and GitHub workflows to organize, revise, and publish a software
+  project
+- Connected software design with music theory concepts through a chord
+  progression component
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+This project made me more interested in the topic I picked. I chose to build a
+component related to harmony and chord progressions because I wanted to connect
+computer science with music, which is something I care about personally. After
+working on it, I feel even more interested in projects that combine technical
+problem solving with another structured field like music theory. This project
+showed me that I am especially motivated when I build software around ideas
+that already matter to me, rather than treating programming as something
+completely separate from my other interests.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+To continue on this path, I could keep building small projects that connect
+software with music, data, or other structured systems. I could also improve
+this component in the future by adding more chord types, more advanced
+progression analysis, or features related to key changes and harmonic
+patterns. In terms of mentors, I could continue learning from my course
+instructors, professors, and classmates who have more experience with software
+design. I could also look for mentors in areas that combine computing with
+creative fields, since that is becoming one of my strongest interests.
 
 ### Changelog
 
-<!-- TODO: update CHANGELOG then delete this comment -->
+
 
 At the end of every assignment, you should update the
 [CHANGELOG.md](../../CHANGELOG.md) file found in the root of the project folder.
@@ -384,7 +439,7 @@ request merge (or at least tag your commits). This is not required.
 
 ### Submission
 
-<!-- TODO: read the submission instructions then delete this comment -->
+
 
 Assuming that your project is in a GitHub repo somewhere and your changes are on
 a proof-of-concept branch, then what we'll want you to do is create a pull

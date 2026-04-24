@@ -1,11 +1,8 @@
+package components.harmony;
+
 import static org.junit.Assert.assertEquals;
 
 import org.junit.Test;
-
-import components.harmony.Chord;
-import components.harmony.HarmonyProgression1L;
-import components.harmony.Pitch;
-import components.harmony.Quality;
 
 /**
  * JUnit tests for {@code HarmonyProgression1L} kernel methods.

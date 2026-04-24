@@ -1,14 +1,10 @@
+package components.harmony;
+
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
 import org.junit.Test;
-
-import components.harmony.Chord;
-import components.harmony.HarmonyProgression;
-import components.harmony.HarmonyProgression1L;
-import components.harmony.Pitch;
-import components.harmony.Quality;
 
 /**
  * JUnit tests for secondary methods of {@code HarmonyProgression}.
